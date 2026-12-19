@@ -5,6 +5,11 @@
   "description": "Block certain pages",
   "version": "2.0",
   "permissions": ["storage"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "dedistract@jlfwong.github.io"
+    }
+  },
   "host_permissions": [
     "https://www.reddit.com/*",
     "https://www.youtube.com/*",
